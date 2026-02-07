@@ -5,9 +5,16 @@ build/
 dist/
 wheels/
 *.egg-info
+.ruff_cache/
+.pytest_cache/
 
 # Virtual environments
 .venv
 
 # Package managment
 uv.lock
+
+# IDE files
+.idea/
+.vscode/
+.trae/
